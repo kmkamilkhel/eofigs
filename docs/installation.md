@@ -9,14 +9,17 @@ geopandas and pypdf (which reads exported PDFs for the font check). On Windows a
 simplest route to these libraries is conda-forge:
 
 ```bash
-conda create -n eofigs -c conda-forge python=3.13 cartopy rioxarray geopandas matplotlib-scalebar pypdf cmcrameri
+conda create -n eofigs -c conda-forge python=3.13 cartopy rioxarray geopandas matplotlib-scalebar pypdf "cmcrameri<2"
 conda activate eofigs
 pip install eofigs
 ```
 
+eofigs needs cmcrameri below 2.0 for now. cmcrameri 2.0 adds colour maps and changes some
+colours; support for it follows ([#45](https://github.com/kmkamilkhel/eofigs/issues/45)).
+
 Environments created before 16 November 2026 may hold the first conda-forge build of
 cmcrameri 1.10, which reports its version as `0.0.0`; pip then installs cmcrameri again from
-PyPI. Run `conda update -c conda-forge cmcrameri` to get the corrected build.
+PyPI. Run `conda install -c conda-forge "cmcrameri>=1.10,<2"` to get the corrected build.
 
 ### Development version
 
