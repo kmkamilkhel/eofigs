@@ -9,13 +9,17 @@ drawn again.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-04
+
+Patch release that requires cmcrameri below 2.0, the colour maps eofigs was checked
+against. Support for cmcrameri 2.0 follows.
+
 ### Changed
 
 - eofigs requires cmcrameri below 2.0 (`cmcrameri>=1.9,<2`). cmcrameri 2.0 (December 2026)
   adds colour maps and changes some colours, which eofigs has not been checked against yet;
   support follows ([#45](https://github.com/kmkamilkhel/eofigs/issues/45)). The same cap is in
   the development environment, the container image and the installation guide.
-
 - The citation page and the README give the version DOI of 0.2.1
   (10.5281/zenodo.24241081).
 - cmcrameri now comes from conda-forge in the development environment and in the installation
@@ -272,7 +276,8 @@ figures: study area map, trend map, event composite and accuracy scatter.
 - Code of conduct (Contributor Covenant 2.1), issue templates, pull request template.
 - Citation file validation and coverage total in continuous integration.
 
-[Unreleased]: https://github.com/kmkamilkhel/eofigs/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/kmkamilkhel/eofigs/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/kmkamilkhel/eofigs/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/kmkamilkhel/eofigs/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/kmkamilkhel/eofigs/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/kmkamilkhel/eofigs/compare/v0.1.0...v0.1.1
