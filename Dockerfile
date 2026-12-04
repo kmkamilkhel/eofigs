@@ -17,7 +17,7 @@ RUN apt-get update \
 
 USER $MAMBA_USER
 RUN micromamba install -y -n base -c conda-forge --override-channels \
-        python=3.13 numpy pandas xarray scipy "matplotlib-base>=3.9" cartopy cmcrameri \
+        python=3.13 numpy pandas xarray scipy "matplotlib-base>=3.9" cartopy "cmcrameri<2" \
         matplotlib-scalebar rioxarray geopandas shapely pyproj pypdf pip \
     && micromamba clean --all --yes
 

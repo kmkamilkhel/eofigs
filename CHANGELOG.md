@@ -11,6 +11,11 @@ drawn again.
 
 ### Changed
 
+- eofigs requires cmcrameri below 2.0 (`cmcrameri>=1.9,<2`). cmcrameri 2.0 (December 2026)
+  adds colour maps and changes some colours, which eofigs has not been checked against yet;
+  support follows ([#45](https://github.com/kmkamilkhel/eofigs/issues/45)). The same cap is in
+  the development environment, the container image and the installation guide.
+
 - The citation page and the README give the version DOI of 0.2.1
   (10.5281/zenodo.24241081).
 - cmcrameri now comes from conda-forge in the development environment and in the installation
